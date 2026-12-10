@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 272" width="1200" height="272" role="img" aria-labelledby="header-title">
+  <title id="header-title">c-onstantine — GitHub Profile</title>
+  <desc>Editorial style profile header, light and dark variants.</desc>
+
+  <text x="48" y="52" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', 'Hiragino Sans GB', Arial, sans-serif" font-size="12" letter-spacing="2.6" fill="#6E7681">PROFILE / 2026</text>
+  <text x="1152" y="52" text-anchor="end" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', 'Hiragino Sans GB', Arial, sans-serif" font-size="12" letter-spacing="1.2" fill="#6E7681">github.com/c-onstantine</text>
+
+  <text x="48" y="132" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', 'Hiragino Sans GB', Arial, sans-serif" font-size="60" font-weight="700" letter-spacing="-1" fill="#E6EDF3">c-onstantine</text>
+
+  <text x="48" y="178" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', 'Hiragino Sans GB', Arial, sans-serif" font-size="21" letter-spacing="0.6" fill="#9198A1">Backend Engineer · Full-Stack in Progress</text>
+
+  <rect x="48" y="202" width="68" height="3" rx="1.5" fill="#5EEAD4">
+    <animate attributeName="width" values="68;104;68" dur="5.6s" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="48" y="242" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', 'Hiragino Sans GB', Arial, sans-serif" font-size="17" letter-spacing="0.2" fill="#8B949E">Four years backend. Two years AI. Full-stack next.</text>
+  <text x="1152" y="242" text-anchor="end" font-family="'Segoe UI', 'Microsoft YaHei', 'PingFang SC', 'Hiragino Sans GB', Arial, sans-serif" font-size="12" letter-spacing="1.6" fill="#6E7681">Beijing · 2026</text>
+</svg>
+
+
+
+
+
