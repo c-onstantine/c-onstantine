@@ -5,7 +5,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-  <img src="assets/header-light.svg" alt="c-onstantine · Backend Engineer · Full-Stack in Progress" width="100%">
+  <img src="assets/header-light.svg" alt="c-onstantine · Backend Engineer · Full-Stack in Progress" width="1200">
 </picture>
 
 I'm **c-onstantine**, four years into backend work: Java, Spring Boot, SQL, and the enterprise systems that have to keep running long after the release.
@@ -19,9 +19,9 @@ My master's research was **program static analysis** — abstract interpretation
 ## Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,python,postgres,redis,docker,git,linux,vue,ts&amp;theme=dark">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,spring,python,postgres,redis,docker,git,linux,vue,ts&amp;theme=light">
-  <img src="https://skillicons.dev/icons?i=java,spring,python,postgres,redis,docker,git,linux,vue,ts&amp;theme=light" alt="Tech stack" width="55%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
+  <img src="assets/stack-light.svg" alt="Tech stack" width="554">
 </picture>
 
 - **Backend · 4 years** · Java 17 / Spring Boot 3 / REST / SQL
@@ -62,4 +62,5 @@ More in the [repository list](https://github.com/c-onstantine?tab=repositories).
 [![GitHub](https://img.shields.io/github/followers/c-onstantine?style=flat-square&logo=github&label=Follow&color=181717)](https://github.com/c-onstantine)
 
 <sub>"Good systems are built by people who got tired of doing it twice." · Last updated 2026-12 · [中文版](README.zh.md)</sub>
+
 

@@ -5,7 +5,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-  <img src="assets/header-light.svg" alt="c-onstantine · 后端工程师 · 转全栈中" width="100%">
+  <img src="assets/header-light.svg" alt="c-onstantine · 后端工程师 · 转全栈中" width="1200">
 </picture>
 
 我是 **c-onstantine**，做了四年后端：Java、Spring Boot、SQL，以及那些上线很久之后还得稳定跑着的企业系统。
@@ -19,9 +19,9 @@
 ## 技术栈 · Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,python,postgres,redis,docker,git,linux,vue,ts&amp;theme=dark">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,spring,python,postgres,redis,docker,git,linux,vue,ts&amp;theme=light">
-  <img src="https://skillicons.dev/icons?i=java,spring,python,postgres,redis,docker,git,linux,vue,ts&amp;theme=light" alt="技术栈" width="55%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
+  <img src="assets/stack-light.svg" alt="技术栈" width="554">
 </picture>
 
 - **后端 · 四年** · Java 17 / Spring Boot 3 / REST / SQL
@@ -62,4 +62,5 @@
 [![GitHub](https://img.shields.io/github/followers/c-onstantine?style=flat-square&logo=github&label=Follow&color=181717)](https://github.com/c-onstantine)
 
 <sub>「好系统，出自那些不愿把同一件事做第二遍的人。」 · 上次更新 2026-12 · [English](README.md)</sub>
+
 
