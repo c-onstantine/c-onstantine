@@ -57,10 +57,11 @@ More in the [repository list](https://github.com/c-onstantine?tab=repositories).
 
 ## Contact
 
-[![Email](https://img.shields.io/badge/Email-1258379023@qq.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:1258379023@qq.com)&nbsp;&nbsp;
+[![Email](https://img.shields.io/badge/Email-ltf971101@foxmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ltf971101@foxmail.com)&nbsp;&nbsp;
 [![Blog](https://img.shields.io/static/v1?label=Blog&message=c-onstantine.github.io&color=111111&style=flat-square&logo=rss&logoColor=white)](https://c-onstantine.github.io)&nbsp;&nbsp;
 [![GitHub](https://img.shields.io/github/followers/c-onstantine?style=flat-square&logo=github&label=Follow&color=181717)](https://github.com/c-onstantine)
 
-<sub>"Good systems are built by people who got tired of doing it twice." · Last updated 2026-12 · [中文版](README.zh.md)</sub>
+<sub>"Without Limit." · Last updated 2026-12</sub>
+
 
 
